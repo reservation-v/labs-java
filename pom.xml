@@ -22,11 +22,13 @@
         <hikaricp.version>7.0.2</hikaricp.version>
         <flyway.version>12.8.1</flyway.version>
         <slf4j.version>2.0.18</slf4j.version>
+        <spring-boot.version>4.1.1</spring-boot.version>
     </properties>
 
     <modules>
         <module>lab-1</module>
         <module>lab-2</module>
+        <module>lab-3</module>
     </modules>
 
     <dependencyManagement>
@@ -70,6 +72,11 @@
     <build>
         <pluginManagement>
             <plugins>
+                <plugin>
+                    <groupId>org.springframework.boot</groupId>
+                    <artifactId>spring-boot-maven-plugin</artifactId>
+                    <version>${spring-boot.version}</version>
+                </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-compiler-plugin</artifactId>
